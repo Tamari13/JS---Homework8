@@ -1,0 +1,326 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(236, 242, 255, 1);
+}
+.container{
+    width: 50%;
+    height: 50%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 1);
+    border-radius: 32px;
+
+}
+.box1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #7755FF 0%, #6943FF 0.01%, #2F2CE9 100%);
+    border-radius: 32px;
+    gap: 15px;
+}
+.text1{
+    color: #CAC9FF;
+    font-style: bold;
+    font: Hanken Grotesk;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+}
+.box1_mini2{
+    background: linear-gradient(180deg, #4D21C9 0%, rgba(37, 33, 201, 0) 100%, rgba(37, 33, 201, 0) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+}
+.num1{
+    color: #FFFFFF;
+    font-family: Hanken Grotesk;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 72px;
+    line-height: 72px;
+    text-align: center;
+}
+.num2{
+    color: #CAC9FF;
+    font-family: Hanken Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 100%;
+}
+.box1_mini3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    column-gap: 22px;
+    width: 70%;
+}
+.text2{
+    color: #FFFFFF;
+    font-family: Hanken Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    text-align: center;
+}
+.text3{
+    color: #CAC9FF;
+    font-family: Hanken Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    text-align: center;
+}
+
+
+.box2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-left: 40px;
+}
+.box2_mini1{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.txt1{
+    color: #303B59;
+    font-family: Hanken Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+}
+.box2_mini2{
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+    
+}
+.input1 {
+    width: 90%;
+    height: 56px;
+    border-radius: 12px;
+    background: #fff8f8;
+    color: #e4605e;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+}
+.text_icon{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 20px;
+}
+.txt2{
+    font-family: Hanken Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #FF5555;
+}
+.numbers{
+    column-gap: 5px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-right: 20px;
+}
+.number1{
+    color: #303B59;
+    font-family: Hanken Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+}
+.number2{
+    color: #303B59;
+    font-family: Hanken Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    opacity: 0.5;
+
+}
+
+.input2{
+    width: 90%;
+    height: 56px;
+    border-radius: 12px;
+    background: #fffaf1;
+    color: #e9b13b;;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+}
+.txt3{
+    font-family: Hanken Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #FFB21E;
+}
+.input3{
+    width: 90%;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-left: 20px;
+    background: #f5fdfa;
+    color: #17b388;
+}
+.txt4{
+    font-family: Hanken Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #00BB8F;    
+}
+.input4{
+    width: 90%;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-left: 20px;
+    background: #f5f6ff;
+    color: #2f2fff;
+}
+.txt5{
+    font-family: Hanken Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #1125D6;
+}
+.box2_mini3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    width: 90%;
+    height: 60px;
+}
+
+.blue-btn{
+    width: 90%;
+    height: 45px;
+    border-radius: 120px;
+    border: none;
+    background-color: #0d3b73;
+    color: #FFFFFF;
+    line-height: 23px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.blue-btn:hover{
+    background-color: rgb(43, 161, 235);
+    color: white;
+    scale: 1.05;
+}
+
+@media (max-width: 1200px){
+    .container{
+    flex-direction: column;
+    height: 900px;
+    }
+    .box1{
+        width: 100%;
+        height: 50%;
+    }
+    .box2{
+        width: 100%;
+        height: 50%; 
+    }
+}
+
+@media (max-width: 600px){
+    .container{
+    width: 90%;
+    }
+}
+
+@media (max-width: 350px){
+    .container{
+    width: 100%;
+    }
+}
+
+
+/* TASK 2 */
+#signup-form{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+#username, #lastname, #email, #password, #confirm-password{
+    display: flex;
+    width: 450px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid #DEDEDE;
+    background-color: #FFF;
+    padding-left: 32px;
+    font-size: 14px;
+}
+#username-error, #lastname-error, #email-error, #password-error, #confirm-password-error {
+    display: flex;
+    justify-content: flex-end;
+    color: #fe0606;
+    font-size: 11px;
+}
+#button {
+    width: 450px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #303B59;
+    border: 1px solid #DEDEDE;
+    color: #FFFFFF;
+    line-height: 23px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+#button:hover{
+    background-color: green;
+}
+
